@@ -1,0 +1,35 @@
+/* 한글 글꼴 적용 */
+body, h1, h2, h3, h4, p, li, a, button {
+    font-family: 'Lato', 'Noto Sans KR', sans-serif;
+}
+
+/* 한글 본문 줄간격, 단어 단위 줄바꿈 */
+#about p, .project-info p, .education-block p, .education-block li {
+    line-height: 1.8;
+    word-break: keep-all;
+}
+
+/* 프로젝트 카드에 사용 기술 표시 */
+.project-info .project-tags {
+    color: #3498db;
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+/* 연락처 영역: 폼 대신 이메일 버튼 */
+#contact .contact-text {
+    color: #fff;
+    margin-bottom: 30px;
+}
+#contact .btn-rounded-white {
+    color: #fff;
+    text-decoration: none;
+}
+#contact .btn-rounded-white:hover {
+    color: #3498db;
+}
+
+/* Bootstrap 5가 링크에 밑줄을 넣어서 템플릿 원래 모양처럼 제거 */
+a {
+    text-decoration: none;
+}

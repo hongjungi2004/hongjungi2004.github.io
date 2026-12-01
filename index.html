@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>홍준기 | Portfolio</title>
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+	<link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@latest/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="mobile-menu-open" class="shadow-large">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+    </div>
+    <!-- End #mobile-menu-toggle -->
+    <header>
+        <div id="mobile-menu-close">
+            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+        </div>
+        <ul id="menu" class="shadow">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#education">Education</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+    </header>
+    <!-- End header -->
+
+    <div id="lead">
+        <div id="lead-content">
+            <h1>홍준기</h1>
+            <h2>Web Developer · 한경국립대학교</h2>
+            <a href="#projects" class="btn-rounded-white">View Projects</a>
+        </div>
+        <!-- End #lead-content -->
+
+        <div id="lead-overlay"></div>
+
+        <div id="lead-down">
+            <span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </span>
+        </div>
+        <!-- End #lead-down -->
+    </div>
+    <!-- End #lead -->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h2 class="heading">About Me</h2>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        안녕하세요, 한경국립대학교에 재학 중인 홍준기(2023810086)입니다.
+                        이번 학기 웹 프로그래밍 수업에서 HTML5와 JavaScript의 기초부터 시작해
+                        Geolocation, Canvas, Web Storage, XML, Ajax와 Open API, Bootstrap을 이용한 반응형 웹,
+                        그리고 PWA까지 직접 만들어 보며 공부했습니다.
+                    </p>
+                    <p>
+                        특히 공공데이터 Open API와 Kakao Map을 엮은 Mashup 웹앱을 여러 개 만들면서,
+                        API 응답 형식이 바뀌어 생긴 오류를 개발자 도구로 직접 찾아 고치고,
+                        CORS 문제와 API 키 노출 문제를 Netlify Functions로 해결하는 경험을 했습니다.
+                        이 사이트에는 그렇게 한 학기 동안 만든 작품들을 모아 두었습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End #about -->
+
+    <div id="education" class="background-alt">
+        <h2 class="heading">Education</h2>
+        <div class="education-block">
+            <h3>한경국립대학교</h3>
+            <span class="education-date">2023 - 재학 중</span>
+            <h4>학번 2023810086</h4>
+            <p>
+                소프트웨어 관련 전공 과목을 수강하며, 웹 프로그래밍 수업에서 실습과제를 매주 진행했습니다.
+            </p>
+        </div>
+        <!-- End .education-block -->
+
+        <div class="education-block">
+            <h3>웹 프로그래밍</h3>
+            <span class="education-date">2026년 2학기</span>
+            <h4>수업에서 다룬 내용</h4>
+            <ul>
+                <li>HTML5, DOM, 이벤트 처리, JavaScript 함수와 객체</li>
+                <li>Geolocation과 Google Maps API, Canvas, Web Storage</li>
+                <li>XML, Ajax, CORS와 Proxy Server, Open API 활용</li>
+                <li>Bootstrap을 이용한 반응형 웹앱, Kakao Map Mashup</li>
+                <li>Netlify 배포와 Netlify Functions, PWA, GitHub Pages</li>
+            </ul>
+        </div>
+        <!-- End .education-block -->
+    </div>
+    <!-- End #education -->
+
+    <div id="projects">
+        <h2 class="heading">Projects</h2>
+        <div class="container">
+            <div class="row">
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/airpollution.png" alt="대기오염정보 조회 Mashup" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>Air Pollution Inquiry Mashup</h3>
+                        <p>
+                            에어코리아 대기오염정보 Open API와 Kakao Map을 결합한 대기오염정보 조회 웹앱입니다.
+                            시도를 선택하거나 내 위치 버튼을 누르면 지도가 해당 지역으로 이동하고,
+                            미세먼지·초미세먼지·오존 등의 실시간 측정값과 등급을 표로 보여 줍니다.
+                            오존주의보 발생정보 API를 추가로 연결해 올해 가장 최근의 오존주의보 발령 내역도 함께 표시했습니다.
+                            Bootstrap 그리드로 화면을 반응형으로 바꾸고, Netlify Functions로 API 키를 숨겨 배포했습니다.
+                        </p>
+                        <p class="project-tags">Kakao Map · AirKorea Open API · Bootstrap 5 · Netlify Functions</p>
+                        <a href="https://jungi-ch23.netlify.app/" target="_blank">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/seoul-event.png" alt="서울특별시 행사 알리미" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>서울시 문화행사 알리미 PWA</h3>
+                        <p>
+                            서울시 열린데이터광장의 문화행사 정보 API를 이용해, 원하는 공연 분야(클래식, 콘서트, 연극, 전시/미술 등)를
+                            선택하면 해당 분야의 행사를 카드 형태로 보여 주는 웹앱입니다.
+                            각 카드에는 대표 이미지, 제목, 공연기간, 공연장, 홈페이지 링크가 들어갑니다.
+                            manifest.json과 Service Worker를 추가해 휴대폰 홈 화면에 설치할 수 있는 PWA로 만들었고,
+                            API 키는 Netlify Functions로 숨겼습니다.
+                        </p>
+                        <p class="project-tags">Seoul Open API · PWA · Service Worker · Bootstrap 5 · Netlify Functions</p>
+                        <a href="https://jungi-ch24-2.netlify.app/" target="_blank">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/seoul-library.png" alt="서울시 공공도서관 검색" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>Kakao Map을 이용한 서울시 공공도서관 검색 Mashup</h3>
+                        <p>
+                            서울시 공공도서관 현황 API와 Kakao Map을 결합한 도서관 검색 웹앱입니다.
+                            구를 선택하고 검색하면 그 구의 도서관들이 지도에 마커로 표시되고,
+                            마커를 누르면 도서관 이름, 주소, 전화번호, 휴관일이 InfoWindow로 나타납니다.
+                            지도 옆에는 도서관 목록과 상세정보가 함께 나오며, Bootstrap으로 PC와 모바일 모두에서 볼 수 있게 만들었습니다.
+                            Netlify Functions로 API 키를 숨겨 배포했고, 홈 화면 아이콘도 추가했습니다.
+                        </p>
+                        <p class="project-tags">Kakao Map · Seoul Open API · Bootstrap 5 · Netlify Functions</p>
+                        <a href="https://jungi-ch22.netlify.app/" target="_blank">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+            </div>
+        </div>
+    </div>
+    <!-- End #projects -->
+
+    <div id="skills" class="background-alt">
+        <h2 class="heading">Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>DOM</li>
+            <li>Bootstrap 5</li>
+            <li>Ajax / Fetch API</li>
+            <li>JSON</li>
+            <li>XML</li>
+            <li>Open API</li>
+            <li>Kakao Map API</li>
+            <li>Google Maps API</li>
+            <li>Geolocation</li>
+            <li>Canvas</li>
+            <li>Web Storage</li>
+            <li>PWA</li>
+            <li>Netlify</li>
+            <li>Netlify Functions</li>
+            <li>Git / GitHub Pages</li>
+        </ul>
+    </div>
+    <!-- End #skills -->
+
+    <div id="contact">
+        <h2>Get in Touch</h2>
+        <p class="contact-text">궁금한 점이나 하고 싶은 이야기가 있다면 메일로 연락 주세요.</p>
+        <a href="mailto:hongjungi2004@gmail.com" class="btn-rounded-white">
+            <i class="fa fa-envelope" aria-hidden="true"></i> hongjungi2004@gmail.com
+        </a>
+    </div>
+    <!-- End #contact -->
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-5 copyright">
+                    <p>
+                        Copyright &copy; <span id="current-year">2026</span> 홍준기
+                    </p>
+                </div>
+                <div class="col-sm-2 top">
+                    <span id="to-top">
+                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
+                    </span>
+                </div>
+                <div class="col-sm-5 social">
+                    <ul>
+                        <li>
+                            <a href="https://github.com/hongjungi2004" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+                        </li>
+                        <li>
+                            <a href="mailto:hongjungi2004@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="js/scripts.min.js"></script>
+</body>
+
+</html>
